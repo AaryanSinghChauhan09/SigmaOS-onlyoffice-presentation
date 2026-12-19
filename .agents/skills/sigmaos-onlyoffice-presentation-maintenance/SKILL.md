@@ -1,6 +1,6 @@
 ---
 name: sigmaos-onlyoffice-presentation-maintenance
-description: Maintain SigmaOS-onlyoffice-presentation (system): SigmaOS OnlyOffice — Presentation component
+description: "Maintain SigmaOS-onlyoffice-presentation (system): SigmaOS OnlyOffice — Presentation component"
 ---
 
 # SigmaOS-onlyoffice-presentation Maintenance & Parity Skill
