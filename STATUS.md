@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS OnlyOffice — Presentation component
+- **Description:** OnlyOffice presentation library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-onlyoffice-presentation` · Version `0.1.0` · Kind `component` · Category `productivity`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
