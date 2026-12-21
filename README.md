@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~384 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-onlyoffice`
+
+Template scaffold merged into SigmaOS-onlyoffice (sigma_hub family plan); repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
