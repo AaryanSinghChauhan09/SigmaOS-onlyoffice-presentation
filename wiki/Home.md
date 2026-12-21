@@ -4,7 +4,7 @@ SigmaOS OnlyOffice — Presentation component
 
 ## Overview
 
-`SigmaOS-onlyoffice-presentation` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-onlyoffice-presentation` — OnlyOffice presentation library. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
