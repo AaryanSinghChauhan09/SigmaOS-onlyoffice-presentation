@@ -1,6 +1,6 @@
 # SigmaOS-onlyoffice-presentation
 
-- **Description:** SigmaOS OnlyOffice — Presentation component
+- **Description:** OnlyOffice presentation library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~384 non-empty LOC
 - **Tests:** none detected
