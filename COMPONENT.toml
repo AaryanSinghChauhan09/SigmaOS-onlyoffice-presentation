@@ -3,6 +3,7 @@ name = "SigmaOS-onlyoffice-presentation"
 version = "0.1.0"
 category = "productivity"
 description = "OnlyOffice presentation library"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
